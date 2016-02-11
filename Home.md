@@ -7,7 +7,7 @@ Berita Bola Terkini dan Terbaru selalu terdapat di Brita Bola. Terdapat pula Jad
 
 Britabola.com menulis dan menyampaikan Berita Bola secara online dengan "Melihat Dari Sisi Yang Lain". Kebutuhan terhadap Berita Bola secara online menekankan pentingnya user internet terhadap Live Score. Live Score Hari Ini Terbaru dan Terkini http://www.britabola.com/live-score-hari-ini/. Kawan Brita Bola bisa memperoleh beragam informasi Live Score Hari Ini yang Terbaru dan Terkini selalu update setiap hari.
 
-Situs ini memberi Jadwal Pertandingan Sepak Bola. Kawan-kawan dapat memperoleh Jadwal Pertandingan dari berbagai liga besar di dunia, baik liga Eropa, Champion, maupun Indonesia. Jadwal tersebut update secara otomatis per menitnya.
+Situs ini memberi Jadwal Pertandingan Sepak Bola. Kawan-kawan dapat memperoleh Jadwal Pertandingan dari berbagai liga besar di dunia, baik liga Eropa, Champion, maupun Indonesia. Jadwal tersebut update secara otomatis per menitnya http://www.britabola.com/jadwal-pertandingan-2/.
 
 Satu hal yang tdak dapat dilupakan adalah Prediksi Sepak Bola yang “ Melihat Dari Sisi Yang Lain”. Prediksi Sepak Bola secara cepat dan akurat. Prediksi Bola dari situs ini menaruh data mengenai pertandingan terakhir tim yang bertanding. Terdapat prediksi skor pertandingan hingga Formasi dan Susunan Pemain Kedua Tim. Situs ini juga memuat Bursa Taruhan Bola Asian http://www.britabola.com/category/prediksi-sepak-bola/.
 
