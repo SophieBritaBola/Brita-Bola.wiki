@@ -1,0 +1,11 @@
+Selamat Datang di Brita Bola Wiki!
+Brita Bola merupakan media informasi dunia bola online www.britabola.com. Situs informasi Live Score Hari Ini, Prediksi Sepak Bola dan Jadwal Pertandingan. Website pemberi info terbaru dan terkini tentang dunia suporter sepak bola secara online. 
+
+Berita Bola Terkini dan Terbaru selalu terdapat di Brita Bola. Terdapat pula Jadwal Pertandingan Sepak Bola berbagai liga di dunia bola. Informasi Liga Inggris, Serie A Italia, Liga Prancis, Liga Spanyol semua terdapat di wwww.britabola.com. Peroleh Berita unik tentang perkembangan Suporter Sepak Bola dan dunia sepak bola Indonesia. Sebagai sebuah media komunitas Dunia Bola yang mengabarkan Berita Bola, maka BritaBola.com mengutamakan kecepatan, ketepatan juga keunikan.
+
+Britabola.com menulis dan menyampaikan Berita Bola secara online dengan "Melihat Dari Sisi Yang Lain". Kebutuhan terhadap Berita Bola secara online menekankan pentingnya user internet terhadap Live Score Hari Ini, Jadwal & Prediksi Sepak Bola secara cepat dan akurat. 
+
+Kawan Brita Bola bisa memperoleh beragam informasi seperti Live Score Hari Ini yang Terbaru dan Terkini selalu update setiap hari. Kawan-kawan dapat memperoleh Jadwal Sepak Bola dari berbagai liga besar di dunia.Satu hal yang tdak dapat dilupakan adalah Prediksi Sepak Bola yang “ Melihat Dari Sisi Yang Lain”. 
+
+Prediksi Bola dari situs ini menaruh data mengenai pertandingan terakhir tim yang bertanding. Terdapat prediksi skor pertandingan hingga FOrmasi dan Susunan Pemain Kedua Tim. Situs ini juga memuat Bursa Taruhan Bola Asian. Selamat menikmati Berita Bola Online dan info Live Score Hari Ini serta Prediksi Sepak Bola melalui website www.britabola.com. 
+Selamat mencoba untuk "Melihat Dari Sisi Yang Lain".
